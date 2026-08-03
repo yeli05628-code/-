@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>舆情监管中心</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">◒</span><span>舆情<span>·</span>监管</span></div>
+    <div class="nav-label">工作台</div>
+    <nav>
+      <button class="nav-item active" data-page="overview"><span>▦</span> 监管总览</button>
+      <button class="nav-item" data-page="topics"><span>◌</span> 舆情事件 <em>12</em></button>
+      <button class="nav-item" data-page="alerts"><span>△</span> 风险预警 <em class="danger">3</em></button>
+      <button class="nav-item" data-page="analysis"><span>⌁</span> 分析报告</button>
+    </nav>
+    <div class="nav-label">配置</div>
+    <nav><button class="nav-item" data-page="sources"><span>⊞</span> 监测来源</button><button class="nav-item" data-page="settings"><span>⚙</span> 系统设置</button></nav>
+    <div class="sidebar-bottom"><div class="live-dot"></div>系统运行正常<br><small>已接入 36 个数据源</small></div>
+  </aside>
+
+  <main>
+    <header>
+      <div class="crumb"><span id="pageTitle">监管总览</span><small>实时掌握全网舆情动态</small></div>
+      <div class="head-actions"><div class="search">⌕ <input placeholder="搜索事件、关键词" /></div><button class="icon-btn" aria-label="通知">♧<i></i></button><div class="avatar">管</div></div>
+    </header>
+
+    <section id="overview" class="page active-page">
+      <div class="welcome"><div><p>2026 年 07 月 28 日，星期二</p><h1>早上好，监管员 <span>陈佳</span></h1><p class="muted">全网态势总体平稳，今日有 3 项风险预警需要关注。</p></div><button class="primary" id="newTask">＋ 新建监测任务</button></div>
+      <div class="stats">
+        <article><div class="stat-top"><span>今日监测信息</span><span class="metric-icon blue">◉</span></div><strong>28,469</strong><p><b class="up">↑ 12.6%</b> 较昨日</p></article>
+        <article><div class="stat-top"><span>风险预警</span><span class="metric-icon orange">△</span></div><strong>03</strong><p><b class="down">↑ 2</b> 较昨日</p></article>
+        <article><div class="stat-top"><span>负面舆情占比</span><span class="metric-icon red">◒</span></div><strong>6.8<small>%</small></strong><p><b class="up">↓ 1.2%</b> 较昨日</p></article>
+        <article><div class="stat-top"><span>已处置事件</span><span class="metric-icon green">✓</span></div><strong>17</strong><p><b class="up">↑ 4</b> 今日完成</p></article>
+      </div>
+      <div class="dashboard-grid">
+        <section class="card trend-card"><div class="card-head"><div><h2>舆情热度趋势</h2><p>近 7 天全网信息声量</p></div><select><option>近 7 天</option><option>近 30 天</option></select></div><div class="legend"><span><i class="line blue-line"></i>全网声量</span><span><i class="line red-line"></i>负面声量</span></div><div class="chart"><div class="y-axis"><span>8k</span><span>6k</span><span>4k</span><span>2k</span><span>0</span></div><svg viewBox="0 0 700 210" preserveAspectRatio="none" aria-label="趋势图"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2a74e8" stop-opacity=".2"/><stop offset="1" stop-color="#2a74e8" stop-opacity="0"/></linearGradient></defs><path class="grid" d="M0 5H700M0 54H700M0 103H700M0 152H700M0 201H700"/><path d="M0 135 L116 118 L233 131 L350 82 L466 104 L583 35 L700 69 L700 210 L0 210Z" fill="url(#fill)"/><path class="main-line" d="M0 135 L116 118 L233 131 L350 82 L466 104 L583 35 L700 69"/><path class="red-chart" d="M0 183 L116 176 L233 180 L350 161 L466 166 L583 131 L700 153"/><circle cx="583" cy="35" r="4" class="blue-dot"/><circle cx="583" cy="131" r="4" class="red-dot"/></svg><div class="x-axis"><span>7/22</span><span>7/23</span><span>7/24</span><span>7/25</span><span>7/26</span><span>7/27</span><span>今日</span></div></div></section>
+        <section class="card sentiment"><div class="card-head"><div><h2>情感倾向分布</h2><p>今日舆情情感分析</p></div><button class="text-btn">查看详情 →</button></div><div class="sentiment-body"><div class="donut"><div><b>28,469</b><small>总信息量</small></div></div><div class="sentiment-list"><p><i class="pos"></i>正面 <b>58.4%</b><span>16,625</span></p><p><i class="mid"></i>中性 <b>34.8%</b><span>9,908</span></p><p><i class="neg"></i>负面 <b>6.8%</b><span>1,936</span></p></div></div></section>
+      </div>
+      <div class="dashboard-grid bottom-grid">
+        <section class="card events"><div class="card-head"><div><h2>重点舆情事件</h2><p>正在跟踪的热点事件</p></div><button class="text-btn">查看全部 →</button></div><div id="eventList"></div></section>
+        <section class="card alerts"><div class="card-head"><div><h2>最新风险预警</h2><p>需要及时响应的风险事项</p></div><button class="text-btn">预警中心 →</button></div><div id="alertList"></div></section>
+      </div>
+    </section>
+
+    <section id="topics" class="page"><div class="list-page-head"><div><h1>舆情事件</h1><p>管理并追踪全网热点舆情事件</p></div><button class="primary">＋ 新建事件</button></div><div class="card toolbar"><div class="search wide">⌕ <input placeholder="搜索事件名称、关键词" /></div><select><option>全部风险等级</option><option>高风险</option><option>中风险</option></select><select><option>全部状态</option><option>跟踪中</option><option>已处置</option></select></div><div class="card table-card"><table><thead><tr><th>事件名称</th><th>风险等级</th><th>情感倾向</th><th>信息量</th><th>最新动态</th><th>状态</th><th></th></tr></thead><tbody id="topicTable"></tbody></table></div></section>
+    <section id="alerts" class="page"><div class="list-page-head"><div><h1>风险预警</h1><p>识别、研判并处置舆情风险</p></div><button class="primary">导出预警清单</button></div><div id="alertCenter" class="alert-center"></div></section>
+    <section id="analysis" class="page placeholder"><span class="large-icon">⌁</span><h1>分析报告</h1><p>舆情专题分析报告将在这里生成。</p><button class="primary">创建分析报告</button></section>
+    <section id="sources" class="page placeholder"><span class="large-icon">⊞</span><h1>监测来源</h1><p>当前已接入 36 个网站、社交平台和新闻数据源。</p><button class="primary">管理数据源</button></section>
+    <section id="settings" class="page placeholder"><span class="large-icon">⚙</span><h1>系统设置</h1><p>配置关键词、告警规则与通知方式。</p><button class="primary">进入设置</button></section>
+  </main>
+  <div id="toast"></div><script src="./app.js"></script>
+</body></html>
